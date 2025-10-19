@@ -1,7 +1,7 @@
 import type React from "react"
 import type { Metadata } from "next"
 import { Inter } from "next/font/google"
-import { Analytics } from "@vercel/analytics/next"
+// La dependencia de Vercel Analytics se elimina
 import "./globals.css"
 import { LanguageProvider } from "@/lib/language-context"
 
@@ -22,7 +22,7 @@ export default function RootLayout({
     <html lang="es" className="dark">
       <body className={`${inter.className} font-sans antialiased`}>
         <LanguageProvider initialLocale="es">{children}</LanguageProvider>
-        <Analytics />
+        {/* Aquí puedes añadir la solución de analíticas que elijas para Netlify */}
       </body>
     </html>
   )
